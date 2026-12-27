@@ -17,7 +17,7 @@ Co-founder of **Savelya MMC**. Mechatronics and robotics student at the National
 ## What I work with
 
 - **Aircraft:** airframe design, fiberglass builds, FPV, flight testing
-- **Autopilots:** ArduPlane setup and tuning, flight log analysis
+- **Autopilots:** our own flight controller with Sea iNav, tuning, flight log analysis
 - **Electronics:** Arduino, ESP32, radio links, robotic arms and tracked robots
 
 ## Links
