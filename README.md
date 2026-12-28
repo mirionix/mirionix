@@ -10,7 +10,7 @@ I design, build and fly unmanned aircraft in Azerbaijan. I study mechatronics an
 <td width="50%" valign="top"><a href="https://github.com/mirionix/qaranqus"><img src="img/qaranqus.jpg" alt="Qaranquş" width="100%"></a><br>Twin-boom UAV with our own flight controller and Sea iNav</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><a href="https://github.com/mirionix/offline-messenger"><img src="img/offline-messenger.jpg" alt="Offline Messenger" width="100%"></a><br>Messages over radio, without internet or a server</td>
+<td width="50%" valign="top"><a href="https://github.com/mirionix/offline-messenger"><img src="img/offline-messenger.jpg" alt="Offline Messenger" width="100%"></a><br>Messages over radio, without internet or a server. Latest prototype on STM32</td>
 <td width="50%" valign="top"><a href="https://github.com/mirionix/fpv-head-tracking"><img src="img/fpv-head-tracking.jpg" alt="FPV Head Tracking" width="100%"></a><br>The camera follows the head of the pilot</td>
 </tr>
 <tr>
@@ -29,7 +29,8 @@ I design, build and fly unmanned aircraft in Azerbaijan. I study mechatronics an
 |---|---|
 | **Aircraft** | Airframe design, fiberglass, 3D printing, FPV, flight testing |
 | **Autopilot** | Our own flight controller, Sea iNav, tuning, flight log analysis |
-| **Electronics** | Arduino, ESP32, radio links, motion sensors, soldering |
+| **Microcontrollers** | Most STM32 versions used in flight controllers and microcontroller boards, ESP32, Arduino |
+| **Electronics** | Radio links, motion sensors, soldering |
 | **Robotics** | Robotic arms, tracked robots, servo control |
 
 ## Follow the builds
